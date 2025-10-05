@@ -6,22 +6,22 @@ import (
 	"strings"
 )
 
-func IsInteger(s string) bool {
+func IsInteger64(s string) bool {
 	_, err := strconv.ParseInt(s, 10, 64)
 	return err == nil
 }
 
-func ToInteger(s string) int64 {
+func ToInteger64(s string) int64 {
 	i, _ := strconv.ParseInt(s, 10, 64)
 	return i
 }
 
-func IsFloat(s string) bool {
+func IsFloat64(s string) bool {
 	_, err := strconv.ParseFloat(s, 64)
 	return err == nil
 }
 
-func ToFloat(s string) float64 {
+func ToFloat64(s string) float64 {
 	f, _ := strconv.ParseFloat(s, 64)
 	return f
 }
